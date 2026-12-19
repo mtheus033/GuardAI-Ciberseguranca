@@ -1,0 +1,1 @@
+from .cli import main\n\nif __name__ == '__main__':\n    raise SystemExit(main())\n
